@@ -1,0 +1,30 @@
+.container {
+    display: grid;
+    grid-template-columns: auto;
+    background-color: lightgoldenrodyellow;
+}
+
+.container div {
+
+}
+
+.container div.header {
+    margin: 50px;
+    text-align: center;
+}
+
+.container #upload-button {
+    background-color: cornflowerblue;
+    color: white;
+    height: 50px;
+    width: 100px;
+    margin-left: 50px;
+    border-color: gray;
+    border-radius: 30px;
+}
+
+.container div.footer {
+    text-align: center;
+    margin: 50px;
+}
+
